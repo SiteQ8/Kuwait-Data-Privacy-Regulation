@@ -1,0 +1,530 @@
+{
+ "title": {
+  "ar": "لائحة حماية خصوصية البيانات في الكويت",
+  "en": "Kuwait Data Privacy Protection Regulation"
+ },
+ "edition": {
+  "ar": "قرار هيئة الاتصالات 26 لسنة 2024",
+  "en": "CITRA Decision 26 of 2024"
+ },
+ "ask_h": {
+  "ar": "ما الذي يلزمك تجاه بيانات مشتركيك؟",
+  "en": "What do you owe your subscribers’ data?"
+ },
+ "lead": {
+  "ar": "للشركات المرخصة من هيئة الاتصالات، تقيم التزامك باللائحة بندا بندا، وتنزل نماذجها، وتحسب مهلة الإخطار إذا حدث اختراق.",
+  "en": "For companies licensed by CITRA. Assess your compliance clause by clause, download the forms, and work out your deadlines if a breach happens."
+ },
+ "cases": {
+  "ar": "هل ينطبق عليك شيء من هذا؟",
+  "en": "Does any of this apply to you?"
+ },
+ "q_minors": {
+  "ar": "لديكم مستخدمون دون 18 سنة",
+  "en": "You have users under 18"
+ },
+ "q_share": {
+  "ar": "تكشفون البيانات لشركة زميلة أو مالكة أو طرف ثالث",
+  "en": "You disclose data to an affiliate, a parent company or a third party"
+ },
+ "q_market": {
+  "ar": "تكشفونها لطرف ثالث لأغراض تسويقية",
+  "en": "You disclose data to a third party for marketing"
+ },
+ "q_abroad": {
+  "ar": "تنقلون البيانات إلى خارج الكويت",
+  "en": "You transfer data outside Kuwait"
+ },
+ "count_l": {
+  "ar": "بندا يلزمك",
+  "en": "clauses bind you"
+ },
+ "fits": {
+  "ar": "على من تسري اللائحة؟",
+  "en": "Who does the regulation bind?"
+ },
+ "fits_1": {
+  "ar": "تلزم مقدمي الخدمة المرخص لهم من الهيئة، وهم من يقدم خدمات الاتصالات العامة أو يدير شبكتها أو يقدم خدمة الإنترنت، ومن يقدم معلومات أو محتوى عبر شبكة اتصالات، سواء عالجوا البيانات داخل الكويت أو خارجها.",
+  "en": "It binds service providers licensed by CITRA: those that offer public telecom services, run the network or provide internet service, and those that provide information or content over a telecom network. It covers processing inside or outside Kuwait."
+ },
+ "fits_2": {
+  "ar": "لا تسري على التحريات الأمنية ورصد المخالفات، ولا على الأحكام القضائية والمطالبات المالية الناشئة عن عقد الاشتراك.",
+  "en": "It does not cover security investigations and the detection of violations, or court judgments and financial claims that arise from the subscription contract."
+ },
+ "print_l": {
+  "ar": "كل خط في البصمة بند من اللائحة، يبدأ من أول تعامل مع المشترك في الوسط وينتهي بالاختراق عند الطرف.",
+  "en": "Each ridge of the print is a clause. The core is the first contact with a subscriber and the edge is a breach."
+ },
+ "k_must": {
+  "ar": "يلزمك",
+  "en": "Binds you"
+ },
+ "k_off": {
+  "ar": "لا ينطبق عليك",
+  "en": "Does not apply to you"
+ },
+ "k_done": {
+  "ar": "مطبق",
+  "en": "Met"
+ },
+ "k_partial": {
+  "ar": "مطبق جزئيا",
+  "en": "Partly met"
+ },
+ "k_missing": {
+  "ar": "غير مطبق",
+  "en": "Not met"
+ },
+ "article": {
+  "ar": "المادة {n}",
+  "en": "Article {n}"
+ },
+ "left": {
+  "ar": "بقي {n} من {m}",
+  "en": "{n} of {m} left"
+ },
+ "all_done": {
+  "ar": "اكتملت",
+  "en": "Complete"
+ },
+ "t_list": {
+  "ar": "التقييم",
+  "en": "Assessment"
+ },
+ "t_clock": {
+  "ar": "عند الاختراق",
+  "en": "Breach"
+ },
+ "t_forms": {
+  "ar": "النماذج",
+  "en": "Forms"
+ },
+ "t_report": {
+  "ar": "التقرير",
+  "en": "Report"
+ },
+ "t_sources": {
+  "ar": "المصدر",
+  "en": "Source"
+ },
+ "tabs": {
+  "ar": "أقسام الأداة",
+  "en": "Sections of the tool"
+ },
+ "theme": {
+  "ar": "الوضع الفاتح أو الداكن",
+  "en": "Light or dark"
+ },
+ "skip": {
+  "ar": "انتقل إلى البنود",
+  "en": "Skip to the clauses"
+ },
+ "search": {
+  "ar": "ابحث في البنود",
+  "en": "Search the clauses"
+ },
+ "filter": {
+  "ar": "ما يعرض",
+  "en": "What to show"
+ },
+ "f_must": {
+  "ar": "ما يلزمك",
+  "en": "Binds you"
+ },
+ "f_open": {
+  "ar": "ما بقي",
+  "en": "Still open"
+ },
+ "f_all": {
+  "ar": "كل البنود",
+  "en": "All"
+ },
+ "nothing": {
+  "ar": "لا يوجد بند بهذا الوصف، فجرب كلمة أخرى أو اعرض كل البنود.",
+  "en": "No clause matches. Try another word or show all clauses."
+ },
+ "must": {
+  "ar": "يلزمك",
+  "en": "Binds you"
+ },
+ "not": {
+  "ar": "لا ينطبق عليك",
+  "en": "Does not apply to you"
+ },
+ "page": {
+  "ar": "صفحة {n}",
+  "en": "Page {n}"
+ },
+ "st_done": {
+  "ar": "مطبق",
+  "en": "Met"
+ },
+ "st_partial": {
+  "ar": "جزئيا",
+  "en": "Partly"
+ },
+ "st_missing": {
+  "ar": "غير مطبق",
+  "en": "Not met"
+ },
+ "st_na": {
+  "ar": "لا ينطبق",
+  "en": "Not applicable"
+ },
+ "st_open": {
+  "ar": "لم يقيم",
+  "en": "Not assessed"
+ },
+ "more": {
+  "ar": "المسؤول والدليل",
+  "en": "Owner and evidence"
+ },
+ "proof": {
+  "ar": "دليل مقترح منا: {x}",
+  "en": "Evidence we suggest: {x}"
+ },
+ "owner": {
+  "ar": "المسؤول",
+  "en": "Owner"
+ },
+ "ev_field": {
+  "ar": "مكان الدليل",
+  "en": "Where the evidence is"
+ },
+ "met": {
+  "ar": "من البنود مطبق",
+  "en": "of the clauses met"
+ },
+ "counted": {
+  "ar": "ما لم تقيمه يحسب غير مطبق، والمطبق جزئيا يحسب نصفا.",
+  "en": "What you have not assessed counts as not met. Partly met counts as half."
+ },
+ "clock_t": {
+  "ar": "مواعيد الإخطار بالاختراق",
+  "en": "Breach notification deadlines"
+ },
+ "clock_p": {
+  "ar": "اكتب متى علمتم بالاختراق لتعرف من تخطر وآخر موعد له، والمهلة ساعات متصلة بتوقيت الكويت تشمل الليل وعطلة نهاية الأسبوع.",
+  "en": "Enter when you learned of the breach to see who to notify and by when. The hours run without a break, through nights and weekends, in Kuwait time."
+ },
+ "known": {
+  "ar": "وقت العلم بالاختراق، بتوقيت الكويت",
+  "en": "When you learned of the breach, Kuwait time"
+ },
+ "now": {
+  "ar": "الآن",
+  "en": "Now"
+ },
+ "large": {
+  "ar": "كشف البيانات ألحق ضررا بعدد كبير من المستخدمين",
+  "en": "The disclosure harmed a large number of users"
+ },
+ "safe": {
+  "ar": "كانت على البيانات المتأثرة تدابير حماية مناسبة، مثل التشفير",
+  "en": "Suitable protection, such as encryption, was applied to the affected data"
+ },
+ "who_authority": {
+  "ar": "إخطار هيئة الاتصالات",
+  "en": "Notify CITRA"
+ },
+ "who_users": {
+  "ar": "إخطار أصحاب البيانات",
+  "en": "Notify the data subjects"
+ },
+ "who_law": {
+  "ar": "إخطار جهات إنفاذ القانون",
+  "en": "Notify law enforcement"
+ },
+ "no_hours": {
+  "ar": "عند حدوث الاختراق، ولا يحدد البند عدد ساعات",
+  "en": "When the breach occurs. The clause sets no number of hours"
+ },
+ "waived": {
+  "ar": "غير لازم بحسب البند 6-4",
+  "en": "Not required under clause 6-4"
+ },
+ "in_hours": {
+  "ar": "خلال {n} ساعة من العلم",
+  "en": "Within {n} hours of learning of it"
+ },
+ "sent": {
+  "ar": "أرسل",
+  "en": "Sent"
+ },
+ "left_t": {
+  "ar": "بقي {h} ساعة و{m} دقيقة",
+  "en": "{h} h {m} min left"
+ },
+ "late": {
+  "ar": "مضى الموعد",
+  "en": "The deadline has passed"
+ },
+ "h_know": {
+  "ar": "العلم",
+  "en": "Known"
+ },
+ "hour": {
+  "ar": "{n} ساعة",
+  "en": "{n} h"
+ },
+ "both": {
+  "ar": "يلزمك الأمران معا، 24 ساعة للهيئة بحسب المادة 6، و72 ساعة للهيئة والمستخدمين وجهات إنفاذ القانون بحسب البند 4-15 إذا تضرر عدد كبير، ولا تحدد اللائحة متى تبدأ مهلة 72 ساعة ولا كم هو العدد الكبير، فحسبناها من وقت العلم.",
+  "en": "Both rules bind you: 24 hours to tell CITRA under article 6, and 72 hours to tell CITRA, users and law enforcement under clause 4-15 if a large number were harmed. The regulation does not say when the 72 hours begin or how many is a large number, so we count from the moment you knew."
+ },
+ "both_safe": {
+  "ar": "يعفي البند 6-4 من إخطار أصحاب البيانات المحمية، لكن البند 4-15 يطلب إخطارهم إذا تضرر عدد كبير، فأبقينا الموعد احتياطا.",
+  "en": "Clause 6-4 waives the notice to people whose data was protected, but clause 4-15 asks for it when a large number were harmed. We keep the deadline to be safe."
+ },
+ "ics": {
+  "ar": "أضف المواعيد إلى تقويمك",
+  "en": "Add the deadlines to your calendar"
+ },
+ "notice_t": {
+  "ar": "تفاصيل الإخطار",
+  "en": "Details of the notice"
+ },
+ "notice_p": {
+  "ar": "هذه هي المعلومات التي تطلبها المادة 6 في الإخطار، وما تتركه فارغا يبقى خانة تملأ في الملف.",
+  "en": "Article 6 asks for this information in the notice. What you leave empty stays as a blank in the file."
+ },
+ "b_nature": {
+  "ar": "طبيعة الاختراق",
+  "en": "Nature of the breach"
+ },
+ "b_data": {
+  "ar": "البيانات المتسربة ومداها",
+  "en": "Data leaked, and how much"
+ },
+ "b_people": {
+  "ar": "الأشخاص المتضررون وعددهم",
+  "en": "People affected, and how many"
+ },
+ "b_security": {
+  "ar": "المستويات الأمنية المتضررة",
+  "en": "Security levels affected"
+ },
+ "b_effects": {
+  "ar": "النتائج المحتملة",
+  "en": "Likely results"
+ },
+ "b_measures": {
+  "ar": "التدابير المتخذة والمقترحة",
+  "en": "Measures taken and proposed"
+ },
+ "b_contact": {
+  "ar": "مسؤول حماية البيانات وكيف يتواصلون معه",
+  "en": "Data protection officer, and how to reach them"
+ },
+ "notice_b": {
+  "ar": "نزل الإخطار بصيغة Word",
+  "en": "Download the notice as a Word file"
+ },
+ "new_breach": {
+  "ar": "ابدأ حالة جديدة",
+  "en": "Start a new case"
+ },
+ "forms_t": {
+  "ar": "نماذج تطلبها اللائحة",
+  "en": "Forms the regulation calls for"
+ },
+ "forms_p": {
+  "ar": "ملفات Word جاهزة للتعبئة، تتغير فقراتها بحسب ما اخترته أعلاه، وراجعها مع إدارتك القانونية قبل استخدامها.",
+  "en": "Word files ready to fill in. Their sections follow what you ticked above. Have your legal department review them before use."
+ },
+ "entity": {
+  "ar": "اسم مقدم الخدمة",
+  "en": "Name of the provider"
+ },
+ "fm_policy": {
+  "ar": "سياسة الخصوصية",
+  "en": "Privacy policy"
+ },
+ "fm_policy_p": {
+  "ar": "تنشر في الموقع وتسلم للمستخدم عند التعاقد، بحسب البند 4-14.",
+  "en": "Published on your website and given to users when they contract, under clause 4-14."
+ },
+ "fm_consent": {
+  "ar": "موافقة على جمع البيانات ومعالجتها",
+  "en": "Consent to collect and process data"
+ },
+ "fm_consent_p": {
+  "ar": "يوقعها طالب الخدمة قبل تقديمها، بحسب البند 2-2، ويوقعها ولي الأمر عمن هو دون 18 سنة.",
+  "en": "Signed by the applicant before the service starts, under clause 2-2, and by the guardian of anyone under 18."
+ },
+ "fm_record": {
+  "ar": "سجل نشاط معالجة",
+  "en": "Record of a processing activity"
+ },
+ "fm_record_p": {
+  "ar": "فيه المعلومات التي يطلبها البند 5-4، وتطلع عليه الهيئة عند الطلب.",
+  "en": "Holds the information clause 5-4 asks for. CITRA can ask to see it."
+ },
+ "fm_requests": {
+  "ar": "سجل الطلبات والشكاوى",
+  "en": "Log of requests and complaints"
+ },
+ "fm_requests_p": {
+  "ar": "لطلبات الوصول والتصحيح والإزالة وغيرها، بحسب البندين 4-8 و5-9.",
+  "en": "For requests to access, correct or remove data and others, under clauses 4-8 and 5-9."
+ },
+ "fm_notice": {
+  "ar": "إخطار الهيئة باختراق",
+  "en": "Breach notice to CITRA"
+ },
+ "fm_notice_p": {
+  "ar": "يعبأ من قسم «عند الاختراق»، ويرسل خلال 24 ساعة بحسب المادة 6.",
+  "en": "Filled in from the Breach section, and sent within 24 hours under article 6."
+ },
+ "print": {
+  "ar": "اطبع التقرير",
+  "en": "Print the report"
+ },
+ "save": {
+  "ar": "احفظ التقييم",
+  "en": "Save the assessment"
+ },
+ "open": {
+  "ar": "افتح تقييما محفوظا",
+  "en": "Open a saved one"
+ },
+ "csv": {
+  "ar": "سجل Excel",
+  "en": "Excel register"
+ },
+ "clear": {
+  "ar": "امسح كل شيء",
+  "en": "Clear everything"
+ },
+ "sure": {
+  "ar": "سيمسح التقييم وبيانات الاختراق من هذا المتصفح، فهل تريد المتابعة؟",
+  "en": "This clears the assessment and the breach details from this browser. Continue?"
+ },
+ "sure_b": {
+  "ar": "ستمسح تفاصيل هذا الاختراق، فهل تريد المتابعة؟",
+  "en": "This clears the details of this breach. Continue?"
+ },
+ "rep_t": {
+  "ar": "تقرير الالتزام بلائحة حماية خصوصية البيانات",
+  "en": "Compliance report, Data Privacy Protection Regulation"
+ },
+ "rep_for": {
+  "ar": "مقدم الخدمة",
+  "en": "Service provider"
+ },
+ "rep_n": {
+  "ar": "البنود الملزمة",
+  "en": "Clauses that bind"
+ },
+ "rep_date": {
+  "ar": "التاريخ",
+  "en": "Date"
+ },
+ "rep_unset": {
+  "ar": "لم يحدد",
+  "en": "Not set"
+ },
+ "c_clause": {
+  "ar": "البند",
+  "en": "Clause"
+ },
+ "c_article": {
+  "ar": "المادة",
+  "en": "Article"
+ },
+ "c_text": {
+  "ar": "المتطلب",
+  "en": "Requirement"
+ },
+ "c_page": {
+  "ar": "الصفحة",
+  "en": "Page"
+ },
+ "c_must": {
+  "ar": "يلزم؟",
+  "en": "Binds?"
+ },
+ "c_status": {
+  "ar": "الحالة",
+  "en": "Result"
+ },
+ "c_owner": {
+  "ar": "المسؤول",
+  "en": "Owner"
+ },
+ "c_evidence": {
+  "ar": "الدليل",
+  "en": "Evidence"
+ },
+ "saved": {
+  "ar": "نزل الملف",
+  "en": "File downloaded"
+ },
+ "opened": {
+  "ar": "فتح التقييم",
+  "en": "Assessment opened"
+ },
+ "cleared": {
+  "ar": "مسح كل شيء",
+  "en": "Everything is cleared"
+ },
+ "badfile": {
+  "ar": "هذا الملف ليس من هذه الأداة",
+  "en": "This file is not from this tool"
+ },
+ "src_t": {
+  "ar": "النص الرسمي",
+  "en": "The official text"
+ },
+ "src_p": {
+  "ar": "أصدرت الهيئة العامة للاتصالات وتقنية المعلومات اللائحة بالقرار 26 لسنة 2024 بتاريخ 7 فبراير 2024، فألغت لائحة القرار 42 لسنة 2021، والأرقام والصفحات هنا من نسختها العربية 2.5، أما الصياغة المختصرة والترجمة والأدلة والنماذج فمن عملنا.",
+  "en": "CITRA issued the regulation by Decision 26 of 2024, dated 7 February 2024, and it repealed the regulation of Decision 42 of 2021. Clause and page numbers here follow its Arabic version 2.5. The short wording, the translation, the evidence and the forms are our own work."
+ },
+ "src_reg": {
+  "ar": "اللائحة، ملف PDF بالعربية",
+  "en": "The regulation, PDF in Arabic"
+ },
+ "src_dec": {
+  "ar": "القرار 26 لسنة 2024",
+  "en": "Decision 26 of 2024, in Arabic"
+ },
+ "src_law": {
+  "ar": "القانون 37 لسنة 2014، ترجمة الهيئة إلى الإنجليزية",
+  "en": "Law 37 of 2014, CITRA’s English translation"
+ },
+ "year_t": {
+  "ar": "مهلة توفيق الأوضاع",
+  "en": "Time to comply"
+ },
+ "year_p": {
+  "ar": "أعطت المادة 7 مقدمي الخدمة مدة لا تتجاوز سنة من تاريخ النشر، والقرار مؤرخ في فبراير 2024، أما تاريخ نشره في الجريدة الرسمية فلم نجده في صفحة الهيئة.",
+  "en": "Article 7 gave providers up to one year from publication. The decision is dated February 2024. We did not find its date in the Official Gazette on CITRA’s page."
+ },
+ "fine_t": {
+  "ar": "المخالفة",
+  "en": "Violations"
+ },
+ "fine_p": {
+  "ar": "تحيل المادة 7 إلى جزاءات القانون 37 لسنة 2014 المعدل بالقانون 98 لسنة 2015، والمادة 64 منه في ترجمة الهيئة تجيز الإنذار بإزالة المخالفة خلال 30 يوما، ووقف الترخيص 3 أشهر، وغرامة لا تزيد على 1,000,000 دينار كويتي عن كل مخالفة، وإلغاء الترخيص، فارجع إلى النص العربي المعدل قبل أن تبني عليها قرارا.",
+  "en": "Article 7 refers to the penalties of Law 37 of 2014 as amended by Law 98 of 2015. In CITRA’s translation, article 64 allows a warning to remove the violation within 30 days, suspension of the licence for 3 months, a fine of up to 1,000,000 Kuwaiti dinars for each violation, and cancellation of the licence. Read the amended Arabic text before you decide anything on it."
+ },
+ "unit_t": {
+  "ar": "كيف عددنا البنود",
+  "en": "How the clauses are counted"
+ },
+ "unit_p": {
+  "ar": "كل بند مرقم في المواد 2 و4 و5 و6 متطلب واحد، وضممنا البند 6-4 إلى 6-3 لأنه إعفاء منه، وجعلنا المادة 3 ثلاثة متطلبات، هي قيام أساس قانوني وموافقة ولي الأمر وإثبات الموافقة، فصار المجموع 38 بندا.",
+  "en": "Each numbered clause of articles 2, 4, 5 and 6 is one requirement. Clause 6-4 is an exemption from 6-3, so the two are together. Article 3 makes three: a legal basis, the guardian’s consent and proof of consent. The total is 38."
+ },
+ "indep": {
+  "ar": "أداة مستقلة لا صلة لها بالهيئة العامة للاتصالات وتقنية المعلومات، والنص المعتمد هو اللائحة بالعربية.",
+  "en": "An independent tool with no link to CITRA. The text that counts is the regulation in Arabic."
+ },
+ "private": {
+  "ar": "يبقى ما تكتبه في متصفحك ولا يرسل إلى أي مكان.",
+  "en": "What you enter stays in your browser and is sent nowhere."
+ },
+ "code": {
+  "ar": "الكود على GitHub",
+  "en": "Code on GitHub"
+ }
+}
